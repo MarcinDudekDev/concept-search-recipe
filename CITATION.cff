@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use or test this recipe, please cite it."
+title: "Search over sentences, not tokens: a recipe for a verifier-guided concept-level LLM"
+type: report
+authors:
+  - family-names: Dudek
+    given-names: Marcin
+version: "1.0"
+date-released: 2026-11-26
+license: CC-BY-4.0
+repository-code: "https://github.com/MarcinDudekDev/concept-search-recipe"
