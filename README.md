@@ -4,7 +4,7 @@ A recipe for a verifier-guided, concept-level LLM. **Idea only, no implementatio
 
 - Author: Marcin Dudek
 - Version 1.0, 2026-11-26
-- DOI: *pending (Zenodo)*
+- Archived (Software Heritage, permanent and dated): [swh:1:snp:61044354f150b74ce9e4f8cc9ac5902841aeb761](https://archive.softwareheritage.org/swh:1:snp:61044354f150b74ce9e4f8cc9ac5902841aeb761)
 - Licence: [CC BY 4.0](LICENSE). Reuse freely, with credit.
 - PDF: [recipe.pdf](recipe.pdf) · Also on Hugging Face: https://huggingface.co/spaces/MythThrazz/concept-search-recipe
 
@@ -76,4 +76,4 @@ If you run any part of this, please open an issue or link your results. A negati
 
 ## How to cite
 
-Marcin Dudek (2026). *Search over sentences, not tokens: a recipe for a verifier-guided concept-level LLM.* Version 1.0. https://github.com/MarcinDudekDev/concept-search-recipe (DOI to follow).
+Marcin Dudek (2026). *Search over sentences, not tokens: a recipe for a verifier-guided concept-level LLM.* Version 1.0. https://github.com/MarcinDudekDev/concept-search-recipe Archived as swh:1:snp:61044354f150b74ce9e4f8cc9ac5902841aeb761.

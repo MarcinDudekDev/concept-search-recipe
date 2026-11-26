@@ -9,3 +9,6 @@ version: "1.0"
 date-released: 2026-11-26
 license: CC-BY-4.0
 repository-code: "https://github.com/MarcinDudekDev/concept-search-recipe"
+identifiers:
+  - type: swh
+    value: "swh:1:snp:61044354f150b74ce9e4f8cc9ac5902841aeb761"
