@@ -6,7 +6,7 @@ A recipe for a verifier-guided, concept-level LLM. **Idea only, no implementatio
 - Version 1.0, 2026-11-26
 - DOI: *pending (Zenodo)*
 - Licence: [CC BY 4.0](LICENSE). Reuse freely, with credit.
-- PDF: [recipe.pdf](recipe.pdf)
+- PDF: [recipe.pdf](recipe.pdf) · Also on Hugging Face: https://huggingface.co/spaces/MythThrazz/concept-search-recipe
 
 **Want to try it?** The experiment in section 4 is split into [open issues](../../issues), one per step, each with its own stop-early condition. Comment on an issue before you start so two people don't run the same thing. Post your numbers in the issue, negative results included.
 
